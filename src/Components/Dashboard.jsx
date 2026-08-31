@@ -5,6 +5,9 @@ import Chat from "./Chat.jsx"
 import Counter from "./Counter.jsx";
 import MessageComposer from "./MessageComposer.jsx";
 import responseButton from "./responseButton.jsx";
+import AvgResLentency from "./AvgResLatency.jsx";
+import TokenUsageAnalyzers from "./TokenUsageAnalyzer.jsx";
+import SuccessRate from "./SuccessRate.jsx";
 function Dashboard() {
     return (
         <>
@@ -18,6 +21,11 @@ function Dashboard() {
         value="$4.82"
         title="Coast Per Request"
         /> 
+        <div className="flex gap-20 mb-8">
+        <AvgResLentency></AvgResLentency>
+        <TokenUsageAnalyzers></TokenUsageAnalyzers>
+        <SuccessRate></SuccessRate>
+        </div>
         <StatusBadge
         status="Online"></StatusBadge>                              
         </div>
