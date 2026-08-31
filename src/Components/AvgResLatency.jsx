@@ -6,7 +6,7 @@ function AvgResLentency(){
     <span className="bg-amber-50 text-xl p-2 rounded-xl">⚡</span>
   </div>
   <div className="text-slate-500 font-medium text-lg leading-tight mt-4">
-    Avg Response<br />Time
+    Avg Response Time
   </div>
 </div>
     )
